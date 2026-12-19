@@ -3,4 +3,4 @@
 # 기본정보
 + 수원 영일중학교 재학
 + 수원 영일중학교 과학 동아리 소속
-+ solved.ac gold3
++ solved.ac Gold3
